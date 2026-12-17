@@ -1,0 +1,12 @@
+{
+  "deliveries": 120,
+  "vehicles": 4,
+  "avg_km": 6.0,
+  "vehicle_capacity": 35,
+  "fuel_price_per_liter": 5.8,
+  "km_per_liter": 9,
+  "driver_hour_cost": 28,
+  "speed_kmh": 32,
+  "service_min": 6,
+  "fixed_vehicle_cost": 180
+}
